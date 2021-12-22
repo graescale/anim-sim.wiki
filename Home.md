@@ -4,8 +4,14 @@
 
 ## Introduction
 
-Have you ever watched a film that drew you in so deeply that you forgot you were watching a film? Have you ever been enraptured such a film when you spotted a visual effect so conspicuous, so blatantly and insultingly obvious that it broke the spell and ripped you out of the film entirely?
+Have you ever watched a film so captivating that you forgot you were even watching a film? Have you ever been held in such a film's enchanting grasp when you suddenly spotted a visual effect so conspicuous, so blatantly and insultingly obvious that it broke this wondrous spell and yanked you back to reality?
 
-Have you ever watched an action sequence and just said, "Nope"? Or found yourself muttering, "Helicopters do not work that way"? Of course you have. We all have. Well, now there's help.
+Have you ever watched an action sequence and just said, "_Nope_"?
 
-From helicopters and planes to butterflies and dragons, ****Anim Sim**** helps animators keep audiences in the film by using our old friend, Physics.
+Have you found yourself pinching the bridge of your nose, muttering, "_Helicopters do not work that way_"?
+
+Of course you have. We all have. But pinch no more because now there's help.
+
+From helicopters and planes to butterflies and dragons, ****Anim Sim**** helps animators keep audiences immersed in film by using our old, reliable friend, Physics.
+***
+
