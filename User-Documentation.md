@@ -40,30 +40,25 @@ Relax. This won't hurt much. Let's talk about derivatives and integrals.
 
 Imagine a helicopter hovering, its rotors creating an upward force equal to gravity's downward force. Now, imagine the helicopter is rotated forward, the rotors are now creating an upward force and a small forward force. This is the force that moves the helicopter and other objects like it forward. The more the helicopter rotates forward, the larger the forward force will be.
 
-Recalling that Force = Mass * Acceleration (F = ma)  we can say that the helicopter's rotation is _proportional_ to its acceleration. (r ∝ a) This is a key concept. A helicopter that is rotated forward will accelerate (continuously increase its speed) forward. 
+Recalling that Force = Mass * Acceleration (F = ma)  we can say
 
-We know that **acceleration** is the rate of change or _derivative_ of **velocity**. (a = Δv)
+* The helicopter's rotation is _proportional_ to its acceleration.
+This is a key concept. A helicopter that is rotated forward will accelerate (continuously increase its speed) forward. 
 
-And we know that **velocity** is the rate of change or _derivative_ of **position**. (v = Δp)
+We also know that **acceleration** is the rate of change or _derivative_ of **velocity**. 
 
-So we can say that **acceleration** is the _2nd derivative_ of **position**. (a = ΔΔp) (*I'm making up this notion for clarity)
+And we know that **velocity** is the rate of change or _derivative_ of **position**.
 
-Now we just have to put these two ideas together:
+So we can also say:
+* **acceleration** is the _2nd derivative_ of **position**.
+
+Let's recap:
 
 * **Rotation** is proportional to **acceleration**
 * **acceleration** is the _2nd derivative_ of **position**.
 
-(r ∝ a) and ( a = ΔΔp) ∴ (r ∝ ΔΔp)
-
- ( r ∝ a ) and **acceleration** is the _2nd derivative_ of **position** (a = ΔΔp) we can say that **rotation** is proportional to the _2nd derivative_ of the **position**. (a = ΔΔp)
-
-∝
-
-* The 1st derivative of an object's position = **velocity**.
-* The 2nd derivative of an object's position = **acceleration**.
-
-* The 1st integral of and object's acceleration = **velocity**.
-* The 2nd integral of and object's acceleration = **position**.
+Therefore:
+* **Rotation** is proportional to the _2nd derivative_ of **position**.
 
 There are two modes:
 * Build rotation based on translation
