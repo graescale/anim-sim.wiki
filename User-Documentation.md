@@ -59,8 +59,9 @@ The Smoothness value must be an odd number.
 **Translation**: Creates an additive animation layer containing translation curves in 2 axes (relative to the Plane parameter) named auto_translation_layer.
 *Pressing the Translation button again will overwrite keys on the auto_translation_layer.
 
-Workflow
-Overview
+## Workflow
+
+### Overview
 
 Anim Sim builds rotation and translation animation on separate animation layers.
 
@@ -80,7 +81,8 @@ It is strongly recommended that you key the object’s translation and rotation 
 
 
 
-Usage
+### Usage
+
 Build Rotation
 
 
@@ -111,7 +113,8 @@ Set desired parameters.
 Press the Build Rotation button.
 Weep in silent awe.
 Adjust the rotation animation as desired and repeat steps 6-8.
-Tips & Tricks
+
+### Tips & Tricks
 
 Key translation and rotation curves each on separate, dedicated animation layers.
 Clicking either Build button will overwrite keys on the associated auto layer only for the time range you set. Keys outside the time range will not be affected.
