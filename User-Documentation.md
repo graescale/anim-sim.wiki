@@ -4,11 +4,66 @@
 
 For step-by-step instructions please see [Usage](#usage).
 
-For example, you can animate a helicopter’s translation and use AnimSim to generate the realistic pitch (rotate X) and roll (rotate Z) necessary to achieve your animated maneuver. 
+# Before You Start...
 
-Likewise, you can animate a helicopter’s rotation, (pitch and roll) and use AnimSim to generate the resulting translation.
+## Why Anim Sim?
 
-You can also use them together. After changing an object’s path or translation, you can simply update the rotation. Don’t like the rotation it generated? Add a rotation layer and keyframe some new poses and then use AnimSim to update the translation.
+In order to get the best results from Anim Sim it's important to understand _why_ we need it in the first place. What exactly is the problem that it solves? First, we need to define an important term so we're all on the same page.
+
+### Self-Balancing Objects
+
+* A self-balancing object is any object whose position is _derived_ from its rotation.
+
+A classic example is a helicopter; it moves simply by changing its orientation. (Eg. Rolling to the right (rotate Z) causes it to move to the right. Pitching down (rotate X) caused it to move forward.) In other words, its orientation _drives_ its position.
+
+Many objects besides helicopters fall under the umbrella of _self-balancing_. There are obvious examples like drones, insects, hummingbirds and less obvious examples like, aeroplanes, dragons and even humans. And yes, balancing an umbrella on your hand falls under the umbrella of self-balancing objects.
+
+### What is the Problem?
+
+The challenge for animators is to visualize and re-create the relationship between a self-balancing object's **position** and **orientation**. And herein lies the problem:
+
+* The **position** is actually the **2nd derivative** of the **orientation**.
+
+Uh oh. Math.
+
+Hold that thought. We've just identified the problem.
+
+The relationship between a self-balancing object's **position** and **orientation** is not open to interpretation; it's governed by the laws of physics. The problem is that animators spend days trying to imaginie, interpret and visualize something that:
+1. Is not open to artistic interpretation.
+2. A computer can calculate in less than a second.
+
+**Anim Sim** saves precious time by accurately calculating this relationship for animators so that they can focus on areas that _are_ open to interpretation.
+
+### Back to the Math
+
+Relax. This won't hurt much. Let's talk about derivatives and integrals.
+
+Imagine a helicopter hovering, its rotors creating an upward force equal to gravity's downward force. Now, imagine the helicopter is rotated forward, the rotors are now creating an upward force and a small forward force. This is the force that moves the helicopter and other objects like it forward. The more the helicopter rotates forward, the larger the forward force will be.
+
+Recalling that Force = Mass * Acceleration (F = ma)  we can say that the helicopter's rotation is _proportional_ to its acceleration. (r ∝ a) This is a key concept. A helicopter that is rotated forward will accelerate (continuously increase its speed) forward. 
+
+We know that **acceleration** is the rate of change or _derivative_ of **velocity**. (a = Δv)
+
+And we know that **velocity** is the rate of change or _derivative_ of **position**. (v = Δp)
+
+So we can say that **acceleration** is the _2nd derivative_ of **position**. (a = ΔΔp) (*I'm making up this notion for clarity)
+
+Now we just have to put these two ideas together:
+
+* **Rotation** is proportional to **acceleration**
+* **acceleration** is the _2nd derivative_ of **position**.
+
+(r ∝ a) and ( a = ΔΔp) ∴ (r ∝ ΔΔp)
+
+ ( r ∝ a ) and **acceleration** is the _2nd derivative_ of **position** (a = ΔΔp) we can say that **rotation** is proportional to the _2nd derivative_ of the **position**. (a = ΔΔp)
+
+∝
+
+* The 1st derivative of an object's position = **velocity**.
+* The 2nd derivative of an object's position = **acceleration**.
+
+* The 1st integral of and object's acceleration = **velocity**.
+* The 2nd integral of and object's acceleration = **position**.
 
 There are two modes:
 * Build rotation based on translation
