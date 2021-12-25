@@ -34,33 +34,31 @@ Run the following command in a Python tab in the Script Editor.
 
 Select a single object and press the `Initialize` button to set the object as the target for future operations. The object’s name will appear next to the button to confirm the selection.
 
-To change objects, select another object and press the Initialize button.
+To change objects, select another object and press the `Initialize` button.
 
-If the object is parented to another animated object (such as the srt_SUB_CON), choose the “Parent” radio button, select the parent object and click Set Parent. The parent object’s name will appear next to the button to confirm the selection.
+If the object has parent with transforms, choose the `Parent` radio button, select the parent object and click `Set Parent`. The parent object’s name will appear next to the button to confirm the selection.
 
-Parameters
-Plane
-Sets the 2D plane in which the object is moving.
+### Parameters
 
-Scale
-Sets the object’s scale. Larger numbers indicate a larger scale.
+**Plane**: Sets the 2D plane in which the object is moving.
 
-Smoothness
-Sets the amount of smoothness to apply to the translation animation in order to build rotation. Maya’s animation curves are deceptively pointy so translation curves must be smoothed before deriving rotation.
+**Scale**: Sets the object’s scale. Larger numbers indicate a larger scale.
+
+**Smoothness**: Sets the amount of smoothness to apply to the translation animation in order to build rotation. Maya’s animation curves are deceptively pointy so translation curves must be smoothed before deriving rotation.
 The Smoothness value must be an odd number.
 
-N.B. Anim Sim requires a pre/post roll equivalent to or greater than the Smoothness value relative to the current Time Slider range. Turn on ‘Auto Pre / Post Roll’ in order to automatically set the pre / post roll range.
+**N.B. Anim Sim requires a pre/post roll equivalent to or greater than the Smoothness value relative to the current Time Slider range. Turn on ‘Auto Pre / Post Roll’ in order to automatically set the pre / post roll range.**
 
-Build
-Auto Pre / Post Roll
-Automatically sets the pre / post roll range so users don’t have to adjust the Time Slider.
-Rotation
-Creates an additive animation layer containing rotation curves in 2 axes (relative to the Plane parameter) named auto_rotation_layer.
+### Build
+
+**Auto Pre / Post Roll**: Automatically sets the pre / post roll range so users don’t have to adjust the Time Slider.
+
+**Rotation**: Creates an additive animation layer containing rotation curves in 2 axes (relative to the Plane parameter) named auto_rotation_layer.
 *Pressing the Rotation button again will overwrite keys on the auto_rotation_layer.
 
-Translation
-Creates an additive animation layer containing translation curves in 2 axes (relative to the Plane parameter) named auto_translation_layer.
+**Translation**: Creates an additive animation layer containing translation curves in 2 axes (relative to the Plane parameter) named auto_translation_layer.
 *Pressing the Translation button again will overwrite keys on the auto_translation_layer.
+
 Workflow
 Overview
 
