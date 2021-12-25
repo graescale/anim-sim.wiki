@@ -1,6 +1,6 @@
 # Description
 
-Anim Sim creates additive animation on layers to simulate the effect of rotation of a self-balancing object on its translation and vice-versa.
+**Anim Sim** creates motion based on pre-existing animation to simulate self-balancing objects.
 
 For example, you can animate a helicopter’s translation and use AnimSim to generate the realistic pitch (rotate X) and roll (rotate Z) necessary to achieve your animated maneuver. 
 
