@@ -34,7 +34,7 @@ The relationship between a hovering object's **position** and **orientation** is
 
 ### The Solution
 
-**Anim Sim** merely leverages the computers computational power to calculate the relationship between **position** and **orientation** for animators so that they can focus on areas that _are_ open to artistic interpretation. Understanding that **position** and **orientation** are rigidly connected and can be calculated is all your really need to know to use the tool. Read on learn more about how it works or skip to the [Workflow](#workflow) section.
+**Anim Sim** merely leverages the computers computational power to calculate the relationship between **position** and **orientation** for animators so that they can focus on areas that _are_ open to artistic interpretation. Understanding that **position** and **orientation** are rigidly connected and can be calculated is all your really need to know to use the tool. Read on learn more about the relationship or skip to the [Workflow](#workflow) section.
 
 Imagine a helicopter hovering and still, its rotors creating an upward force equal to gravity's downward force. Now, imagine the helicopter is rotated forward, the rotors are now creating an upward force and a small forward force. This is the force that moves the helicopter and other objects like it forward. The more the helicopter rotates forward, the larger the forward force will be.
 
@@ -58,8 +58,24 @@ Let's recap:
 Therefore:
 * **Rotation** is proportional to the _2nd derivative_ of **position**.
 
+# Workflow
 
+## Overview
 
+Stop. Please read [Before You Start...](#before-you-start) before proceeding to the Workflow.
+
+Anim Sim simulates a hovering object's motion by using pre-existing transformation (eg. translation) as an input to calculate and output its respective transformation (eg. rotation) on an animation layer. Simply put, put keys on an animation channel then push a button to make it look like a real, hovering object.
+
+A hovering object's **position** and **orientation** are connected; any change to one will require a recalculation of the other. Let's call the re-calculation _Synchronize_. 
+
+A typical workflow is as follows:
+
+1. Animate an object's translation.
+2. Anim Sim > Synchronize Rotation. 
+3. Adjust the rotation as desired.
+4. Anim Sim > Synchronize Translation.
+
+Anim Sim is non-destructive. The animation it generates is placed on an animation layer.
 
 # Launching
 
@@ -75,7 +91,7 @@ Run the following command in a Python tab in the Script Editor.
 
 `anim_sim = AnimSim()`
 
-# Overview
+# Functions
 
 ## Initialization
 
@@ -105,25 +121,6 @@ The Smoothness value must be an odd number.
 
 **Translation**: Creates an additive animation layer containing translation curves in 2 axes (relative to the Plane parameter) named auto_translation_layer.
 *Pressing the Translation button again will overwrite keys on the auto_translation_layer.
-
-# Workflow
-
-## Overview
-
-Stop. Please read [Before You Start...](#before-you-start) before proceeding to the Workflow.
-
-Anim Sim simulates a hovering object's motion by using pre-existing transformation (eg. translation) as an input to calculate and output its respective transformation (eg. rotation) on an animation layer. Simply put, put keys on an animation channel then push a button to make it look like a real, hovering object.
-
-A hovering object's **position** and **orientation** are connected; any change to one will require a recalculation of the other. Let's call the re-calculation _Synchronize_. 
-
-A typical workflow is as follows:
-
-1. Animate an object's translation.
-2. Anim Sim > Synchronize Rotation. 
-3. Adjust the rotation as desired.
-4. Anim Sim > Synchronize Translation.
-
-Anim Sim is non-destructive. The animation it generates is placed on an animation layer.
 
 ## Usage
 
