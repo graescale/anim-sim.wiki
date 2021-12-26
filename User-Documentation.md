@@ -10,7 +10,7 @@ For step-by-step instructions please see [Usage](#usage).
 
 In order to get the best results from Anim Sim it's helpful to understand _why_ we need it in the first place. What exactly is the problem? What is Anim Sim meant to do. First, we need to define an important term so we're all on the same page.
 
-### Self-Balancing Objects
+### Hovering Objects
 
 * A hovering object is any object whose position is _derived_ from its rotation.
 
@@ -34,11 +34,11 @@ The relationship between a hovering object's **position** and **orientation** is
 
 ### The Solution
 
-**Anim Sim** leverages computers to calculate the relationship between **position** and **orientation** for animators so that they can focus on areas that _are_ open to artistic interpretation. Understanding that **position** and **orientation** are connected and can be calculated is all your really need to know to use the tool.
+**Anim Sim** merely leverages the computers computational power to calculate the relationship between **position** and **orientation** for animators so that they can focus on areas that _are_ open to artistic interpretation. Understanding that **position** and **orientation** are rigidly connected and can be calculated is all your really need to know to use the tool. Read on learn more about how it works or skip to the [Workflow](#workflow) section.
 
 Imagine a helicopter hovering and still, its rotors creating an upward force equal to gravity's downward force. Now, imagine the helicopter is rotated forward, the rotors are now creating an upward force and a small forward force. This is the force that moves the helicopter and other objects like it forward. The more the helicopter rotates forward, the larger the forward force will be.
 
-Recalling that Force = Mass * Acceleration (F = ma)  we can say
+Recalling that Force = Mass * Acceleration (F = ma)  we can say:
 
 * The helicopter's rotation is _proportional_ to its acceleration.
 This is a key concept. A helicopter that is rotated forward will accelerate (continuously increase its speed) forward. 
@@ -47,7 +47,7 @@ We also know that **acceleration** is the rate of change or _derivative_ of **ve
 
 And we know that **velocity** is the rate of change or _derivative_ of **position**.
 
-So we can also say:
+So we can therefore say:
 * **acceleration** is the _2nd derivative_ of **position**.
 
 Let's recap:
@@ -58,9 +58,8 @@ Let's recap:
 Therefore:
 * **Rotation** is proportional to the _2nd derivative_ of **position**.
 
-There are two modes:
-* Build rotation based on translation
-* Build translation based on rotation.
+
+
 
 # Launching
 
@@ -111,7 +110,15 @@ The Smoothness value must be an odd number.
 
 ## Overview
 
-Anim Sim builds rotation and translation animation on separate animation layers.
+Stop. Please read [Before You Start...](#BeforeYouStart...) before proceeding to the Workflow.
+
+Anim Sim simulates a hovering object's motion by using pre-existing transformation (eg. translation) as an input to calculate and output its respective transformation (eg. rotation) on an animation layer. 
+
+We know that a hovering object's **position** and **orientation** are connected; any change to one will require a
+
+
+
+
 
 Rotation is built by first creating or editing an object’s translation and clicking the Build Rotation button. This will generate rotation curves on an automatically created auto_rotation_layer.
 Translation is built by first creating or editing an object’s rotation and clicking the Build Translation button. This will generate translation curves on an automatically created auto_translation_layer.
