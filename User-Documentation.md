@@ -93,6 +93,8 @@ Run the following command in a Python tab in the Script Editor.
 
 # Functions
 
+![](https://github.com/graescale/python-advanced-assignments/blob/main/02_style/documentation/images/animSim.png)
+
 ## Initialization
 
 Select a single object and press the `Initialize` button to set the object as the target for future operations. The object’s name will appear next to the button to confirm the selection.
@@ -124,7 +126,7 @@ The Smoothness value must be an odd number.
 
 # Usage
 
-## Build Rotation
+## Synchronize Rotation
 
 1. Animate an object’s translation (dedicated animation layer recommended).
 2. Launch the tool. (You may also launch it before animating).
@@ -132,15 +134,16 @@ The Smoothness value must be an odd number.
 4. Press the Initialize button.
 5. Verify the name displayed in the tool is correct.
 6. Set desired parameters.
-7. Verify that  Auto Pre / Post is checked **or** you have animated both pre and post-roll equivalent to or greater than the Smoothness parameter value and that the pre and post-roll are visible within the Time Slider.
-8. Verify that the object’s local and global rotation values (i.e. parents, SRT controls, etc.) are a constant 0.
-9. Press the Build Rotation button.
-10. Enjoy the miracle of creation.
-11. Adjust the translation animation as desired and repeat steps 6-10.
+7. Verify that
+* Auto Pre / Post is checked
+OR
+* You have animated both pre and post-roll equivalent to or greater than the Smoothness parameter value and that the pre and post-roll are visible within the Time Slider.
+8. Press the Build Rotation button.
+9. Adjust the translation animation as desired and repeat steps 6-10.
 
 *N.B. AnimSim builds rotation curves based on the object's global translation. This includes translation on animation layers as well as point constraints.
 
-## Build Translation
+## Synchronize Translation
 
 1. Animate an object’s rotation (dedicated animation layer recommended) (or build it with the Build Rotation button).
 2. Launch the tool. (You may also launch it before animating).
@@ -149,8 +152,7 @@ The Smoothness value must be an odd number.
 5. Verify the name displayed in the tool is correct.
 6. Set desired parameters.
 7. Press the Build Rotation button.
-8. Weep in silent awe.
-9. Adjust the rotation animation as desired and repeat steps 6-8.
+8. Adjust the rotation animation as desired and repeat steps 6-7.
 
 ## Tips & Tricks
 
