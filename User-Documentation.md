@@ -34,7 +34,7 @@ The relationship between a hovering object's **position** and **orientation** is
 
 ### The Solution
 
-**Anim Sim** merely leverages the computers computational power to calculate the relationship between **position** and **orientation** for animators so that they can focus on areas that _are_ open to artistic interpretation. Understanding that **position** and **orientation** are rigidly connected and can be calculated is all your really need to know to use the tool. Read on learn more about the relationship or skip to the [Workflow](#workflow) section.
+**Anim Sim** merely leverages the computer's computational power to calculate the relationship between **position** and **orientation** for animators so that they can focus on areas that _are_ open to artistic interpretation. Understanding that **position** and **orientation** are rigidly connected and can be calculated is all your really need to know to use the tool. Read on learn more about the relationship or skip to the [Workflow](#workflow) section.
 
 Imagine a helicopter hovering and still, its rotors creating an upward force equal to gravity's downward force. Now, imagine the helicopter is rotated forward, the rotors are now creating an upward force and a small forward force. This is the force that moves the helicopter and other objects like it forward. The more the helicopter rotates forward, the larger the forward force will be.
 
