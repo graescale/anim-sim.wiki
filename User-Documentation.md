@@ -30,7 +30,7 @@ Hold that thought. We've just identified the problem.
 
 The relationship between a hovering object's **position** and **orientation** is mathematically defined. It's not ambiguous or up for discussion; it's governed by the laws of physics. The problem is that animators waste days of work trying to imagine, interpret and visualize something that:
 1. is not open to artistic interpretation.
-2. a computer can do, really, really fast.
+2. a computer can accurately do, really, really, ridiculously fast.
 
 ### The Solution
 
