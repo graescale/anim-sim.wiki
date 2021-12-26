@@ -110,24 +110,20 @@ The Smoothness value must be an odd number.
 
 ## Overview
 
-Stop. Please read [Before You Start...](#BeforeYouStart...) before proceeding to the Workflow.
+Stop. Please read [Before You Start...](#before-you-start) before proceeding to the Workflow.
 
-Anim Sim simulates a hovering object's motion by using pre-existing transformation (eg. translation) as an input to calculate and output its respective transformation (eg. rotation) on an animation layer. 
+Anim Sim simulates a hovering object's motion by using pre-existing transformation (eg. translation) as an input to calculate and output its respective transformation (eg. rotation) on an animation layer. Simply put, put keys on an animation channel then push a button to make it look like a real, hovering object.
 
-We know that a hovering object's **position** and **orientation** are connected; any change to one will require a
+A hovering object's **position** and **orientation** are connected; any change to one will require a recalculation of the other. Let's call the re-calculation _Synchronize_. 
 
+A typical workflow is as follows:
 
+1. Animate an object's translation.
+2. Anim Sim > Synchronize Rotation. 
+3. Adjust the rotation as desired.
+4. Anim Sim > Synchronize Translation.
 
-
-
-Rotation is built by first creating or editing an object’s translation and clicking the Build Rotation button. This will generate rotation curves on an automatically created auto_rotation_layer.
-Translation is built by first creating or editing an object’s rotation and clicking the Build Translation button. This will generate translation curves on an automatically created auto_translation_layer.
-
-Creating realistic hovering motion depends on an object’s translation and rotation being synchronized. After creating or editing translation keys, Build Rotation will match the rotation to the object’s current global translation. Likewise, after you create or edit rotation keys, Build Translation will match the translation to the object’s current global rotation.
-
-To keep the rotation and translation synchronized, the general workflow follows a simple, repeatable pattern:
-
-It is strongly recommended that you key the object’s translation and rotation on separate, dedicated animation layers.
+Anim Sim is non-destructive. The animation it generates is placed on an animation layer.
 
 ## Usage
 
