@@ -8,37 +8,35 @@ For step-by-step instructions please see [Usage](#usage).
 
 ## Why Anim Sim?
 
-In order to get the best results from Anim Sim it's helpful to understand _why_ we need it in the first place. What exactly is the problem? First, we need to define an important term so we're all on the same page.
+In order to get the best results from Anim Sim it's helpful to understand _why_ we need it in the first place. What exactly is the problem? What is Anim Sim meant to do. First, we need to define an important term so we're all on the same page.
 
 ### Self-Balancing Objects
 
-* A self-balancing object is any object whose position is _derived_ from its rotation.
+* A hovering object is any object whose position is _derived_ from its rotation.
 
-A classic example is a helicopter; it moves simply by changing its orientation. (Eg. Rolling to the right (rotate Z) causes it to move to the right. Pitching down (rotate X) caused it to move forward.) In other words, its orientation _drives_ its position.
+A classic example is a helicopter; it moves simply by changing its orientation. (Eg. Rolling to the right (rotate Z) causes it to move to the right. Pitching down (rotate X) causes it to move forward.) In other words, its orientation _drives_ its position.
 
-Many objects besides helicopters fall under the umbrella of _self-balancing_. There are obvious examples like drones, insects, hummingbirds and less obvious examples like, aeroplanes, dragons and even humans. And yes, balancing an umbrella on your hand falls under the umbrella of self-balancing objects.
+In animation, many objects besides helicopters can fall under the umbrella of _hovering_. There are obvious examples like drones, insects, hummingbirds and less obvious examples like, aeroplanes, dragons and even humans.
 
-### What is the Problem?
+### The Problem?
 
-The challenge for animators is to visualize and re-create the relationship between a self-balancing object's **position** and **orientation**. And herein lies the problem:
+The challenge for animators is to visualize and re-create the relationship between a hovering object's **position** and **orientation**. And herein lies the problem:
 
-* The **position** is actually the **2nd derivative** of the **orientation**.
+* The **position** is equal to the **2nd derivative** of the **orientation**.
 
 Uh oh. Math.
 
 Hold that thought. We've just identified the problem.
 
-The relationship between a self-balancing object's **position** and **orientation** is not open to interpretation; it's governed by the laws of physics. The problem is that animators spend days trying to imaginie, interpret and visualize something that:
-1. Is not open to artistic interpretation.
-2. A computer can calculate in less than a second.
+The relationship between a hovering object's **position** and **orientation** is mathematically defined. It's not ambiguous or up for discussion; it's governed by the laws of physics. The problem is that animators waste days of work trying to imagine, interpret and visualize something that:
+1. is not open to artistic interpretation.
+2. a computer can do, really, really fast.
 
-**Anim Sim** saves precious time by accurately calculating this relationship for animators so that they can focus on areas that _are_ open to interpretation.
+### The Solution
 
-### Back to the Math
+**Anim Sim** leverages computers to calculate the relationship between **position** and **orientation** for animators so that they can focus on areas that _are_ open to artistic interpretation. Understanding that **position** and **orientation** are connected and can be calculated is all your really need to know to use the tool.
 
-Relax. This won't hurt much. Let's talk about derivatives and integrals.
-
-Imagine a helicopter hovering, its rotors creating an upward force equal to gravity's downward force. Now, imagine the helicopter is rotated forward, the rotors are now creating an upward force and a small forward force. This is the force that moves the helicopter and other objects like it forward. The more the helicopter rotates forward, the larger the forward force will be.
+Imagine a helicopter hovering and still, its rotors creating an upward force equal to gravity's downward force. Now, imagine the helicopter is rotated forward, the rotors are now creating an upward force and a small forward force. This is the force that moves the helicopter and other objects like it forward. The more the helicopter rotates forward, the larger the forward force will be.
 
 Recalling that Force = Mass * Acceleration (F = ma)  we can say
 
@@ -118,7 +116,7 @@ Anim Sim builds rotation and translation animation on separate animation layers.
 Rotation is built by first creating or editing an object’s translation and clicking the Build Rotation button. This will generate rotation curves on an automatically created auto_rotation_layer.
 Translation is built by first creating or editing an object’s rotation and clicking the Build Translation button. This will generate translation curves on an automatically created auto_translation_layer.
 
-Creating realistic self-balancing motion depends on an object’s translation and rotation being synchronized. After creating or editing translation keys, Build Rotation will match the rotation to the object’s current global translation. Likewise, after you create or edit rotation keys, Build Translation will match the translation to the object’s current global rotation.
+Creating realistic hovering motion depends on an object’s translation and rotation being synchronized. After creating or editing translation keys, Build Rotation will match the rotation to the object’s current global translation. Likewise, after you create or edit rotation keys, Build Translation will match the translation to the object’s current global rotation.
 
 To keep the rotation and translation synchronized, the general workflow follows a simple, repeatable pattern:
 
