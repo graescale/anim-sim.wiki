@@ -19,8 +19,6 @@ Anim Sim has 5 main sections:
 * numpy
 * sciPy
 
-
-
 # Launching
 
 In Maya, open the Script Editor and click:
@@ -34,4 +32,6 @@ Choose:
 Run the following command in a Python tab in the Script Editor.
 
 `anim_sim = AnimSim()`
+
+
 
