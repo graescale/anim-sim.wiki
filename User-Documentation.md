@@ -1,6 +1,6 @@
 # Description
 
-**Anim Sim** creates motion based on pre-existing animation to simulate self-balancing objects.
+**Anim Sim** simulates hovering objects by building on pre-existing animation.
 
 For step-by-step instructions please see [Usage](#usage).
 
@@ -8,7 +8,7 @@ For step-by-step instructions please see [Usage](#usage).
 
 ## Why Anim Sim?
 
-In order to get the best results from Anim Sim it's important to understand _why_ we need it in the first place. What exactly is the problem that it solves? First, we need to define an important term so we're all on the same page.
+In order to get the best results from Anim Sim it's helpful to understand _why_ we need it in the first place. What exactly is the problem? First, we need to define an important term so we're all on the same page.
 
 ### Self-Balancing Objects
 
