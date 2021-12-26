@@ -11,6 +11,7 @@ Anim Sim is a tool that helps animators create realistic motion for self balanci
 
 [User Documentation](https://github.com/graescale/anim-sim/wiki/User-Documentation)
 
+[Developer Documentation](https://github.com/graescale/anim-sim/wiki/Developer-Documenation)
 
 
 
