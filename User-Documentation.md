@@ -18,7 +18,7 @@ A classic example is a helicopter; it moves simply by changing its orientation. 
 
 In animation, many objects besides helicopters can fall under the umbrella of _hovering_. There are obvious examples like drones, insects, hummingbirds and less obvious examples like, aeroplanes, dragons and even humans.
 
-### The Problem?
+### The Problem
 
 The challenge for animators is to visualize and re-create the relationship between a hovering object's **position** and **orientation**. And herein lies the problem:
 
